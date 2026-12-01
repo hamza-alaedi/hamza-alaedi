@@ -23,6 +23,14 @@ No employer code or data is published here.
 - **Governed AI.** Every model call is logged and budget-capped, untrusted text is treated as data, personal data is masked.
 - **Verify before publish.** Every price, page order and alert is read back or checked against independent evidence.
 
+### University projects (I led the AI in both)
+- **[Growtica](https://github.com/hamza-alaedi/growtica-smart-agriculture)** — graduation project, graded **96/100**:
+  plant-disease detection (92.54% on real-world photos, 38 classes), a two-stage toxic-plant classifier (94.41% AUC)
+  and an Arabic plant-care assistant (agent + RAG, Llama 3.3 70B).
+- **[Naba](https://github.com/hamza-alaedi/naba-arabic-voice-assistant)** — junior project, graded **94/100**: an
+  Arabic voice assistant for blind users — image captioning, visual question answering (PaliGemma, 87%) and Syrian
+  banknote recognition (93.2%).
+
 ### Research
 - **Multi-modal sudden-cardiac-death risk** (RISE-MICCAI mentorship): ECG + cardiac MRI + clinical fusion, interpretable
   by design. The full pipeline is built; training is on hold until access to the restricted cohorts is granted.
