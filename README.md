@@ -10,12 +10,13 @@ as multi-tenant SaaS that any rental company could run. Before that: AI research
 
 | System | What it does | In numbers |
 |---|---|---|
-| **Arbiter** — market intelligence, pricing & ranking | Reads the rental market, verifies every price, and ranks and prices the fleet on the company website through a human-approved, read-back-verified chain. A governed LLM layer drives ~20 AI features. | 53 market sources · 950 API endpoints · 6,000+ tests · full-site re-rank: 154 of 156 pages verified 100% |
+| **Arbiter** — market intelligence, pricing & ranking · [case study →](https://github.com/hamza-alaedi/arbiter-case-study) | Reads the rental market, verifies every price, and ranks and prices the fleet on the company website through a human-approved, read-back-verified chain. A governed LLM layer drives ~20 AI features. | 53 market sources · 950 API endpoints · 6,000+ tests · full-site re-rank: 154 of 156 pages verified 100% |
 | **Sentinel** — fleet telematics, risk & parts · [case study →](https://github.com/hamza-alaedi/sentinel-case-study) | Validates every GPS reading with 11 physics checks and verifies each alert against independent evidence before it is sent. Renter-risk scoring, sanctions screening, parts-price intelligence. | 91.2% of sent alerts correct vs 71.3% from the GPS provider · 375K lost readings found and restored · ~8,000 tests |
 | **Customer Desk** — sales conversation intelligence *(in development)* | Turns every WhatsApp sales conversation into a deal with a proven outcome; AI analysis of lost deals and coaching for salespeople. | 36,250 deals re-settled against ERP contracts · 93% of rentals linked to their conversation |
 
 Case studies — architecture, design decisions and measured results, with demo code on synthetic data:
-[Sentinel](https://github.com/hamza-alaedi/sentinel-case-study) is up; Arbiter and Customer Desk are next.
+[Sentinel](https://github.com/hamza-alaedi/sentinel-case-study) and [Arbiter](https://github.com/hamza-alaedi/arbiter-case-study)
+are up; Customer Desk is next.
 No employer code or data is published here.
 
 ### How I work
