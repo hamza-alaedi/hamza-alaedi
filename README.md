@@ -1,11 +1,12 @@
 ## Hamza Alaedi — AI Engineer
 
 I ship governed LLM features and the verification layers that make AI and data systems trustworthy in production,
-and then I run them every day.
+and I ran them every day until my contract ended in December 2026.
 
 From February to December 2026 I was the sole engineer at Faster Rent a Car, a UAE car-rental group, for its platforms: fleet telematics and
-risk, and market intelligence, ranking and pricing, used by 2 rental companies, plus a dataset built from the
-group's sales conversations to train customer-facing models. Before that: AI research in medical imaging.
+risk, and market intelligence, ranking and pricing, used by 2 rental companies. Both are still in production, used
+by the staff and maintained by someone else since I left. Now I am building my own sales-conversation dataset to
+train customer-facing models. Before that: AI research in medical imaging.
 
 ### What I have built
 
@@ -13,7 +14,7 @@ group's sales conversations to train customer-facing models. Before that: AI res
 |---|---|---|
 | **Arbiter** — market intelligence, pricing & ranking · [case study →](https://github.com/hamza-alaedi/arbiter-case-study) | Grows revenue per car: each rental company ranks and prices every car on its own website by the factors it chooses, on verified market prices, through a human-approved, read-back-verified chain; partner cars sourced when demand outruns the fleet. A governed LLM layer runs 23 AI features. | 53 market sources · competitor data 99.2% correct after a link-by-link audit · full-site re-rank: 154 of 156 pages matched exactly · used by 2 rental companies |
 | **Sentinel** — fleet telematics, risk & parts · [case study →](https://github.com/hamza-alaedi/sentinel-case-study) | Protects a rental fleet and its revenue: grades every GPS reading with 12 validity checks, checks each alert before anyone is told and proves it afterwards against fines and toll crossings. Renter-risk scoring, sanctions screening, parts prices. | traffic fines down 82% after it reached staff (company study) · staff messages ~300–400 → ~50–60 a day · only 2.6% of sent alerts withdrawn · 375K missing readings restored · used by 2 rental companies |
-| **Sales Conversation Data & Model Training** *(stopped when my contract ended, Dec 2026)* · [case study →](https://github.com/hamza-alaedi/customer-desk-case-study) | Turns the group's WhatsApp sales conversations into a clean, verified, privacy-safe dataset for training multilingual customer-facing models, on a foundation where only a rental contract proves an outcome. | ~2.4M messages collected, cleaned and masked · 36,250 deals re-settled against contracts · 227 unsupported "wins" caught · stopped at the data stage, no model trained |
+| **Sales-Conversation Dataset** *(independent, ongoing)* · [case study →](https://github.com/hamza-alaedi/sales-conversation-dataset) | My own project: a clean, verified, privacy-safe dataset from sales conversations gathered from several sources, to train multilingual customer-facing models, on a foundation where only a closed-deal record proves an outcome. | ~2.4M messages collected, cleaned and masked · 36,250 deals re-settled against closed-deal records · 227 unsupported "wins" caught |
 
 Each case study covers the architecture, design decisions and measured results, with demo code on synthetic data.
 No employer code or data is published here.
